@@ -1,1 +1,7 @@
-Welcome to the zookeepr wiki!
+Welcome to the Zookeepr wiki!
+
+[[Roadmap]]
+
+[[Email Thread Dump]]
+
+[[Hackfest Plans]]
