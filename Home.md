@@ -5,3 +5,5 @@ Welcome to the Zookeepr wiki!
 [[Email Thread Dump]]
 
 [[Hackfest Plans]]
+
+[[How to Contribute]]
