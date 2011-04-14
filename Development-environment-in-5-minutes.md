@@ -30,7 +30,7 @@ Fork zookeepr on github and clone your fork
 Start up the vagrant instance
 
     export PATH=/var/lib/gems/1.8/bin:$PATH
-    cd vagrant
+    cd zookeepr/vagrant
     vagrant up
 
 This will build and start up the VM. You can get a console by running
