@@ -18,7 +18,9 @@ You will end up with a URL like https://github.com/$USER/zookeepr.
 
 ### Clone your fork
 
-```git clone git@github.com:USER/zookeepr```
+```console
+git clone git@github.com:USER/zookeepr
+```
 
 This takes a few minutes, so you can continue with the other steps while this is happening...
 
@@ -26,14 +28,14 @@ There are other suggestions at [[http://help.github.com/fork-a-repo/]] for thing
 
 ### Install required OS packages
 
-```
+```console
 sudo apt-get install python-dev
 sudo apt-get install python-pip
 ```
 
 These are required for the Python package lxml:
 
-```
+```console
 sudo apt-get install libxml2-dev
 sudo apt-get install libxslt-dev
 ```
@@ -73,7 +75,7 @@ A full list of commands is at [[http://www.doughellmann.com/docs/virtualenvwrapp
 
 ### Create a virtualenv for zookeepr
 
-```
+```console
 mkvirtualenv --no-site-packages zookeepr
 ```
 
@@ -81,61 +83,67 @@ Creating it will also activate it, so now the shell prompt will be prefixed by "
 
 ### Use pip to install Python dependencies
 
-Create a file requirements.txt which contains the following (without indentation):
+Create a file requirements.txt which contains the following:
 
-    AuthKit
-    Beaker
-    FormEncode
-    Mako
-    MarkupSafe
-    Paste
-    PasteDeploy
-    PasteScript
-    PIL
-    Pygments
-    Pylons==0.9.7
-    Routes
-    SQLAlchemy
-    Tempita
-    WebError
-    WebHelpers
-    WebOb
-    WebTest
-    decorator
-    dnspython
-    elementtree
-    lxml
-    nose
-    python-openid
-    simplejson
-    wsgiref
+   AuthKit
+   Beaker
+   FormEncode
+   Mako
+   MarkupSafe
+   Paste
+   PasteDeploy
+   PasteScript
+   PIL
+   Pygments
+   Pylons==0.9.7
+   Routes
+   SQLAlchemy
+   Tempita
+   WebError
+   WebHelpers
+   WebOb
+   WebTest
+   decorator
+   dnspython
+   elementtree
+   lxml
+   nose
+   python-openid
+   simplejson
+   wsgiref
 
 (This list is based on a previous attempt at this approach, see [[http://lists.zookeepr.org/public/zookeepr-devel/2010-September/000350.html]]. It would make sense to commit this to src...)
 
 Then run:
 
-$ pip install -r requirements.txt
+```console
+pip install -r requirements.txt
+```
 
 Make sure your virtualenv is activated when you run this command, then pip will only install these packages for this virtualenv.
 
 ### Create a lca_info config file
 
-$ cp zookeepr/config/lca_info.py.sample zookeepr/config/lca_info.py
+```console
+cp zookeepr/config/lca_info.py.sample zookeepr/config/lca_info.py
+```
 
 ### Set up Pylons
 
 In your zookeepr checkout directory:
 
-$ python setup.py develop
-$ paster make-config zookeepr config.ini
-$ paster setup-app config.ini
+```console
+python setup.py develop
+paster make-config zookeepr config.ini
+paster setup-app config.ini
+```
 
 The final line this command will print out is something like "serving on 0.0.0.0:5000 view at http://127.0.0.1:5000" Visit that URL in wala, zookeepr.
 
 By visiting http://127.0.0.1:5000/admin> you will be prompted to log in and redirected to the administration hub. Default credentials are:
 
-   email:    admin@zookeepr.org
-   password: password
+* email:    admin@zookeepr.org
+* password: password
 
 
 ## Q&A
