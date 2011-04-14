@@ -14,13 +14,14 @@ browse to the VM for testing.
 
 You will need rubygems, vagrant and virtualbox installed on your system
 
-Instructions on installing VIrtualBox can be found on the Vitualbox
+Instructions on installing VirtualBox can be found on the Vitualbox
 [wiki](http://www.virtualbox.org/wiki/Downloads).
 
 To get vagrant installed
 
     sudo aptitude install rubygems
     sudo gem install vagrant
+    sudo gem install virtualbox
 
 Fork zookeepr on github and clone your fork
 
@@ -28,6 +29,7 @@ Fork zookeepr on github and clone your fork
 
 Start up the vagrant instance
 
+    export PATH=/var/lib/gems/1.8/bin:$PATH
     cd vagrant
     vagrant up
 
