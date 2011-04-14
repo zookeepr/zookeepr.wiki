@@ -55,8 +55,8 @@ virtualenv is something you can use to create an isolated Python development env
 
 In your shell initialisation file (eg. ~/.bashrc), add two lines like this:
 
-   export WORKON_HOME=$HOME/.virtualenvs
-   source /usr/local/bin/virtualenvwrapper.sh
+    export WORKON_HOME=$HOME/.virtualenvs
+    source /usr/local/bin/virtualenvwrapper.sh
 
 (Change the path to virtualenvwrapper.sh depending on where it was installed by pip.)
 
@@ -85,32 +85,33 @@ Creating it will also activate it, so now the shell prompt will be prefixed by "
 
 Create a file requirements.txt which contains the following:
 
-   AuthKit
-   Beaker
-   FormEncode
-   Mako
-   MarkupSafe
-   Paste
-   PasteDeploy
-   PasteScript
-   PIL
-   Pygments
-   Pylons==0.9.7
-   Routes
-   SQLAlchemy
-   Tempita
-   WebError
-   WebHelpers
-   WebOb
-   WebTest
-   decorator
-   dnspython
-   elementtree
-   lxml
-   nose
-   python-openid
-   simplejson
-   wsgiref
+    AuthKit
+    Beaker
+    FormEncode
+    Mako
+    MarkupSafe
+    Paste
+    PasteDeploy
+    PasteScript
+    PIL
+    Pygments
+    Pylons==0.9.7
+    Routes
+    SQLAlchemy
+    Tempita
+    WebError
+    WebHelpers
+    WebOb
+    WebTest
+    decorator
+    dnspython
+    elementtree
+    lxml
+    nose
+    python-openid
+    simplejson
+    wsgiref 
+
 
 (This list is based on a previous attempt at this approach, see [[http://lists.zookeepr.org/public/zookeepr-devel/2010-September/000350.html]]. It would make sense to commit this to src...)
 
