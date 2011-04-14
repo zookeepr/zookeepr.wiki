@@ -55,7 +55,7 @@ virtualenv is something you can use to create an isolated Python development env
 
 In your shell initialisation file (eg. ~/.bashrc), add two lines like this:
 
-   export WORKON_HOME=$HOME/.virtualenvs
+    export WORKON_HOME=$HOME/.virtualenvs
     source /usr/local/bin/virtualenvwrapper.sh
 
 (Change the path to virtualenvwrapper.sh depending on where it was installed by pip.)
