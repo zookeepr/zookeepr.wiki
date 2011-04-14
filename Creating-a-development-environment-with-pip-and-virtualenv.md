@@ -55,7 +55,7 @@ virtualenv is something you can use to create an isolated Python development env
 
 In your shell initialisation file (eg. ~/.bashrc), add two lines like this:
 
-    export WORKON_HOME=$HOME/.virtualenvs
+   export WORKON_HOME=$HOME/.virtualenvs
     source /usr/local/bin/virtualenvwrapper.sh
 
 (Change the path to virtualenvwrapper.sh depending on where it was installed by pip.)
@@ -150,7 +150,10 @@ By visiting http://127.0.0.1:5000/admin> you will be prompted to log in and redi
 ## Q&A
 
 Q. Why is Pylons 0.9.7 specified?
+
 A. The latest Pylons version is 1.0, but it is not backwards compatible. See [[https://github.com/zookeepr/zookeepr/issues/37]].
 
+
 Q. I am having trouble with 'import Image' ?
+
 A. Previously it seemed that if PIL was installed via OS packages (as python-imaging), you could do 'import Image', whereas if it was installed via pip (as PIL), you should do 'from PIL import Image'. By 'previously', I mean 'the last time I tried this'. See [[http://lists.zookeepr.org/public/zookeepr-devel/2010-September/000350.html]]. Perhaps it has been fixed... But if you have this error, you will need to patch zookeepr as described in that link.
