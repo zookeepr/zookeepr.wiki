@@ -137,6 +137,7 @@ In your zookeepr checkout directory:
 python setup.py develop
 paster make-config zookeepr config.ini
 paster setup-app config.ini
+paster serve --reload config.ini
 ```
 
 The final line this command will print out is something like "serving on 0.0.0.0:5000 view at http://127.0.0.1:5000" Visit that URL in wala, zookeepr.
