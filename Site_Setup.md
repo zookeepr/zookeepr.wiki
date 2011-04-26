@@ -4,7 +4,8 @@ What an admin does to bring up the site for a conference.
 zookeepr$ touch zookeepr.wsgi
 
 1.  edit lca_info.py file - all kinds of stuff in there.   
-todo: default_email='foo@bar.com', use that for all email settings.
+todo: default_email='foo@bar.com', use that for all email settings.  
+todo: rename lca_info.py to info.py
 
 zookeepr/config.ini
 53:sqlalchemy.url = postgres://user:pw@localhost/dbname
