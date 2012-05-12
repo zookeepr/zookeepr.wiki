@@ -11,5 +11,7 @@ Welcome to the Zookeepr wiki!
 Installation Guides
 
 [[Zookeepr Installation Instructions]]
+
 [[Creating a Development Environment with pip and virtualenv]]
+
 [[Creating a Development Environment using Vagrant and VirtualBox]]
