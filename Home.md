@@ -1,4 +1,4 @@
-Welcome to the Zookeepr wiki!
+# Welcome to the Zookeepr wiki!
 
 [[Roadmap]]
 
@@ -8,7 +8,9 @@ Welcome to the Zookeepr wiki!
 
 [[How to Contribute]]
 
-Installation Guides
+# Installation Guides
+
+Here are some guides to getting Zookeepr going on your system. None of them are too straight forward.
 
 [[Zookeepr Installation Instructions]]
 
