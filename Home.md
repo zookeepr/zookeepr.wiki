@@ -12,8 +12,8 @@
 
 Here are some guides to getting Zookeepr going on your system. None of them are too straight forward.
 
-[[Zookeepr Installation Instructions]]
-
 [[Creating a Development Environment with pip and virtualenv]]
 
 [[Creating a Development Environment using Vagrant and VirtualBox]]
+
+[[Zookeepr Installation Instructions]]
