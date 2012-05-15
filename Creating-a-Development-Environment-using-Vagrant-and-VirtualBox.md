@@ -37,6 +37,10 @@ This will build and start up the VM. You can get a console by running
 
     vagrant ssh
 
+Then run
+
+    sudo sh postinstall.sh
+
 You will find the Zookeepr code base in /vagrant this is a shared copy of the zookeepr clone on your local machine.
 
 For more details on how to use Vagrant for development please see the [Vagrant
@@ -48,7 +52,7 @@ website](http://vagrantup.com).
 
 That's it. That will create the VM and set up everything required for a running zookeepr instance.
 
-You can browse to it at http://localhost:8080
+You can browse to it at [[http://localhost:8080]]
 
 You can now edit code locally and it will immediately be visible to the VM. You can even view the VMs logs on your local laptop in the logs directory.
 
