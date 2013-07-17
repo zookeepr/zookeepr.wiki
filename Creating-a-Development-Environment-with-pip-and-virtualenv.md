@@ -42,10 +42,11 @@ sudo apt-get install libxslt-dev
 
 ### Use pip to install virtualenv and virtualenvwrapper
 
-(NB: on Fedora, you can just install virtualenvwrapper from yum)
+(NB: on Fedora, you can just ```sudo yum install python-virtualenvwrapper```)
 
 ```console
-sudo yum install python-virtualenvwrapper
+sudo pip install virtualenv
+sudo pip install virtualenvwrapper
 ```
 
 virtualenv is something you can use to create an isolated Python development environment. This helps isolate your dependencies, especially when used with pip. virtualenvwrapper provides some convenient short-hand shell commands to make virtualenv nicer to use. Documentation is at [[http://www.doughellmann.com/docs/virtualenvwrapper/]].
@@ -57,7 +58,7 @@ In your shell initialisation file (eg. ~/.bashrc), add two lines like this:
     export WORKON_HOME=$HOME/.virtualenvs
     source /usr/local/bin/virtualenvwrapper.sh
 
-(Change the path to virtualenvwrapper.sh depending on where it was installed.  For instance, it will be at /usr/bin/virtualenvwrapper.sh on Fedora.)
+(Change the path to virtualenvwrapper.sh depending on where it was installed.  For instance, on Fedora it is installed at /usr/bin/virtualenvwrapper.sh.)
 
 WORKON_HOME is a directory where virtualenvwrapper is going to collect the virtualenvs that you use it to create. 
 
