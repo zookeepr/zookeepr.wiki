@@ -1,3 +1,3 @@
 ## This doc is obsolete
 
-Read INSTALL.md in the repo instead.
+Read [INSTALL.md](https://github.com/zookeepr/zookeepr/blob/master/INSTALL.md) instead.
